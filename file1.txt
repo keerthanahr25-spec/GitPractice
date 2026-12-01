@@ -1,1 +1,2 @@
 Learning Git and GitHub
+Practising Git commands on AWS EC2
